@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: Gemini
+- Original prompt: write me an email for my boss
+- Result: Gemini wrote a generic, overly broad email template with placeholders because it had no information about Lumio, my role, Marek, or the move to Magrathea.
+- Improved prompt: Context: I am a project manager at Lumio (a 40-person lamps and light fittings company) in Light City, Ursa Minor Beta (year 7419). Lumio is moving its headquarters to Magrathea, and I am relocating in 5 weeks while also managing the launch of the AUBE lamp range for Bazar Betelgeuse (35 shops, planned in 6 weeks, with delays/issues). My manager is Marek, and my colleagues are Sofia (designer), Thomas (production), Aiko (logistics), and Léo (marketing). Goal: Write a clear, professional email to Marek asking for details on how Lumio's move to Magrathea will work and how it interacts with the AUBE launch timeline. Constraints: Ask specifically about exact dates/times, what employees need to prepare, what relocation costs/logistics are covered, and how we should prioritize AUBE given current hiccups. Keep the tone polite, concise, and action-oriented. Do not include any personal sensitive data. Format: A ready-to-send email with a Subject line and bulleted questions.
+- Result: Gemini generated a targeted email addressed to Marek with a clear subject line and specific questions covering relocation dates, preparation tasks, covered costs, and AUBE launch priorities.
+- What made the difference: Providing the character's role, company context, specific questions, constraints, and desired format turned a generic template into a ready-to-use message tailored to the situation.
+
+MESSAGE 2
+- Tool used: Gemini
+- Original prompt: dinner idea
+- Result: Gemini gave a few random everyday recipes without knowing I have a household of four including two young children or that I am packing boxes for a move.
+- Improved prompt: Context: I live in a rented flat in Light City, Ursa Minor Beta (year 7419) with my partner and our 2 children (ages 9 and 6)—4 people at the table. We are packing up to move to Magrathea in 5 weeks, so things are busy around the house. Goal: Suggest a practical dinner idea for tonight that works for both adults and young kids while packing boxes. Constraints: Maximum 30 minutes to prepare, minimal cleanup/dishes, kid-friendly flavors, and realistic for a busy moving week. No personal sensitive data. Format: Dish name, estimated prep/cook time, simple step-by-step instructions, and a short note on why it works for the kids and moving schedule.
+- Result: Gemini suggested a quick, low-cleanup meal suited for two adults and two young kids with a 30-minute limit, clear steps, and a brief note on why it fits a busy moving evening.
+- What made the difference: Specifying the household size, children's ages, moving context, time and cleanup limits, and output structure produced a practical meal plan instead of generic ideas.
+
+MESSAGE 3
+- Tool used: Gemini
+- Original prompt: explain pensions
+- Result: Gemini produced a formal, technical explanation filled with financial and legal terms that would be hard for a young child to follow.
+- Improved prompt: Context: I am a parent of two children (ages 9 and 6) living in Light City, Ursa Minor Beta in the year 7419. My 9-year-old just asked why their grandmother doesn't work anymore. Goal: Explain what a pension is in a clear, relatable way that a 9-year-old can easily understand. Constraints: Keep the language age-appropriate, warm, and jargon-free, using a simple everyday analogy (such as saving up or workers contributing together for later). Keep it brief (around 100–150 words). Format: Short paragraphs with a simple summary at the end I can say out loud.
+- Result: Gemini gave a short, warm explanation using an easy-to-follow analogy for a nine-year-old, ending with a brief spoken summary.
+- What made the difference: Defining the nine-year-old audience, banning jargon, setting a short word count, and requesting a spoken summary made the explanation clear and immediately usable.
